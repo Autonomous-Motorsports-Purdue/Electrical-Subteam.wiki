@@ -4,8 +4,7 @@
 Brief description of the project, its purpose, and what problem it solves.
 
 ## Contributors
-- Name – email@example.com
-- Name – email@example.com
+- Name and email
 
 ## Project Status
 Status (Active / On Hold / Completed)
