@@ -80,7 +80,9 @@ Goal: High resistance at initial connection, reduce resistance at steadystate
 
 Why do we use mosfets instead of mechanical switches?
 When a switch closes:
-*-The contacts physically bounce
-*-They do not close cleanly once
-*-They close then open then close and then open again
-*This is called contact bounce.
+* The contacts physically bounce
+* The contacts physically bounce
+* They do not close cleanly once
+* They close then open then close and then open again
+* Good amount of power loss and overall less efficient than mosfets 
+
