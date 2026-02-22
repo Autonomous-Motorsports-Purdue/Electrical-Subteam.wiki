@@ -85,4 +85,5 @@ When a switch closes:
 * They do not close cleanly once
 * They close then open then close and then open again
 * Good amount of power loss and overall less efficient than mosfets 
-
+## Antispark designs
+https://github.com/msglazer/Anti-Spark_Switch?tab=readme-ov-file
