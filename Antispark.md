@@ -92,4 +92,7 @@ Why use a Solid State (MOSFET) AntiSpark?
 -   **Arcing:** Mechanical contacts sustain an arc as they approach each other.
     
 -   **Inrush Control:** MOSFETs can be turned on "softly" (PWM or linear region) to ramp voltage smoothly, eliminating the spike entirely.
+
+##Parts List
+- 
     
